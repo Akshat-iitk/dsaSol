@@ -4,6 +4,7 @@ public:
         stack<char> s ;
         for(auto it : st)
         {
+            //(%24) to make the string circular 
             if(!s.empty() && abs(s.top()-it)%24==1) s.pop() ;
             else s.push(it) ;
         }
